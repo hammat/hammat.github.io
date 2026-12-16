@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta name='robots' content='noindex, nofollow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'/>
+    <title>Hammat - Campagne sans validation in iframe (UAT adyen-tap-to-pay)</title>
+    <style>
+        body { margin: 0; font-family: system-ui, sans-serif; background: #f6f1e7; color: #2b2b2b; }
+        header, footer { padding: 24px 16px; background: #e4d6b8; }
+        main { max-width: 900px; margin: 0 auto; padding: 16px; }
+        .filler p { line-height: 1.6; }
+    </style>
+</head>
+<body>
+<header>
+    <strong>Hammat</strong> (fake host page — UAT adyen-tap-to-pay, modern embed)
+</header>
+<main>
+    <section class="filler">
+        <h1>Campagne sans validation</h1>
+        <p>Cette page imite un site externe qui intègre le formulaire « Campagne sans validation » de l'environnement UAT adyen-tap-to-pay avec le code d'intégration moderne (div + script).</p>
+    </section>
+
+    <div class="iframe-asc-container" data-type="collect" data-collect-id="01M9ZNT26P9GFED1FRMSE994X6"></div>
+    <script src="https://assoconnect-uat-app-service-b-adyen-tap-to-pay.azurewebsites.net/public/build/js/iframe.js"></script>
+
+    <section class="filler">
+        <h2>Après le formulaire</h2>
+        <p>Contenu du site hôte sous le formulaire : mentions, partenaires, liens vers les réseaux sociaux.</p>
+    </section>
+</main>
+<footer>Pied de page du site hôte</footer>
+</body>
+</html>
